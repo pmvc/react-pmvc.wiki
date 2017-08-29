@@ -1,0 +1,1 @@
+1. cp .env.sample to .env.pmvc
